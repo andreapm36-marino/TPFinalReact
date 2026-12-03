@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ajedrez",
+    "description": "El ajedrez es un juego de estrategia entre dos jugadores cuyo objetivo es dar jaque mate al rey del oponente.",
+    "price": 12500,
+    "image": "/img/games/Ajedrez.jpg",
+    "category": "A partir de 8 años"
+  },
+  {
+    "id": 2,
+    "name": "Backgammon",
+    "description": "El backgammon es un juego de tablero para dos jugadores que combina azar y estrategia, cuyo objetivo es sacar todas las fichas del tablero antes que el oponente.",
+    "price": 12500,
+    "image": "/img/games/Backgammon.jpg",
+    "category": "A partir de 8 años"
+  },
+  {
+    "id": 3,
+    "name": "Burako",
+    "description": "El burako es un juego de naipes de la familia rummy, cuyo objetivo es crear grupos de cartas del mismo valor o escaleras del mismo palo para luego finalizar jugando o descartando todas las cartas de la mano.",
+    "price": 28900,
+    "image": "/img/games/Burako.jpg",
+    "category": "A partir de 8 años"
+  },
+  {
+    "id": 4,
+    "name": "Ludo",
+    "description": "Ludo es un juego de mesa en el que los jugadores deben trasladar sus fichas desde la salida hasta la meta siguiendo las tiradas de un dado.",
+    "price": 35000,
+    "image": "/img/games/Ludo.jpg",
+    "category": "Todas las edades"
+  },
+  {
+    "id": 5,
+    "name": "Monopoly",
+    "description": "Monopoly es un juego de mesa en el que los jugadores compran, venden y gestionan propiedades para ser el último jugador económicamente solvente.",
+    "price": 42000,
+    "image": "/img/games/Monopoly.jpg",
+    "category": "A partir de 8 años"
+  },
+  {
+    "id": 6,
+    "name": "Scrabble",
+    "description": "Scrabble es un juego de mesa de palabras en el que los jugadores forman palabras sobre un tablero para obtener la mayor cantidad de puntos posible",
+    "price": 45500,
+    "image": "/img/games/Scrabble.jpg",
+    "category": "Todas las edades"
+  }
+]
